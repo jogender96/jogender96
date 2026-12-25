@@ -1,7 +1,7 @@
 # Hi 👋, I'm Jogender Yadav
 **AI & Machine Learning Engineer | MCA & B.Sc | End-to-End ML & MLOps Builder**
 
-📍 Rewari, Haryana, India &nbsp;|&nbsp; 💼 [LinkedIn](https://linkedin.com) &nbsp;|&nbsp; 🌐 [Live ML App](https://loan-default-jogender.streamlit.app/) &nbsp;|&nbsp; 📧 jogenderyadav9643@gmail.com
+📍 Rewari, Haryana, India &nbsp;|&nbsp; 💼 [LinkedIn](https://linkedin.com) &nbsp;|&nbsp; 🌐 [Live ML App](https://loan-default-jogender.streamlit.app/) &nbsp;|&nbsp; 📧 jogender.yadav.ds@gmail.com
 
 ---
 
