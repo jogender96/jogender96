@@ -1,26 +1,31 @@
-## Hi 😄 I am Jogender Yadav
-👋 Hi there! I'm a passionate Data Science student on a mission to build smart, data-driven solutions.
-🤖 Deeply interested in Machine Learning, AI, and turning raw numbers into meaningful insights.
-🎓 Currently building a strong technical foundation in Data Science and practical AI engineering.
-💻 Skilled in Python, data analysis, statistical modelling, and machine learning algorithms.
-🚀 Passionate about turning project ideas into working, real-world applications.
-📚 Constant learner who enjoys exploring new algorithms, frameworks, and tools every day.
-🎯 Focused on solving real-world problems using clear, data-backed decisions.
-💡 I believe in writing clean code, asking the right questions, and learning by doing.
-🤝 Always open to collaborating on open-source projects, team builds, and data challenges.
-📫 Let's connect, share ideas, and build something great together!
+# Hi 👋, I'm Jogender Yadav
+**AI & Machine Learning Engineer | MCA & B.Sc | End-to-End ML & MLOps Builder**
 
-## My GitHub Stats
-![My GitHub stats](https://github-readme-streak-stats.herokuapp.com/?user=jogender96)
+📍 Rewari, Haryana, India &nbsp;|&nbsp; 💼 [LinkedIn](https://linkedin.com) &nbsp;|&nbsp; 🌐 [Live ML App](https://loan-default-jogender.streamlit.app/) &nbsp;|&nbsp; 📧 jogenderyadav9643@gmail.com
+
+---
+
+### 👨‍💻 About Me
+- 🚀 Passionate about taking **Machine Learning & Deep Learning** models out of Jupyter notebooks and deploying them as **real-time production web apps & REST APIs**.
+- 🎓 Academic Background: **MCA** & **B.Sc** | Experience as **Machine Learning Intern**.
+- 🔍 Core Focus: **Predictive Modeling, Credit Risk Analytics, Explainable AI (SHAP), FastAPI Microservices, and MLOps**.
+
+---
 
 ### 🛠️ Tech Stack & Tools
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+- **Programming & Data:** `Python` `SQL` `Pandas` `NumPy` `SciPy`
+- **Machine Learning & DL:** `Scikit-Learn` `Deep Learning` `SHAP (Explainable AI)` `Feature Engineering` `Joblib`
+- **Backend, UI & Cloud:** `FastAPI` `Uvicorn` `Pydantic` `Streamlit` `Render` `Git & GitHub`
+- **Visualization:** `Plotly` `Matplotlib` `Seaborn`
 
-### 📫 Connect with Me
-* 💼 **LinkedIn:** [Jogender Yadav](https://linkedin.com/in/jogender-yadav)
+---
+
+### 🌟 Featured Production Project
+
+#### 🏦 [End-to-End Loan Default Prediction & Credit Risk Dashboard](https://github.com/jogender96/loan_default)
+- **🌐 Live Dashboard:** https://loan-default-jogender.streamlit.app/
+- **⚡ FastAPI Swagger Docs:** https://loan-default-backend-uzoh.onrender.com/docs
+- **Highlights:** Decoupled **FastAPI** backend on Render + **Streamlit** frontend, custom threshold tuning (`0.45`) for class imbalance, automated EMI/LTI metrics, **SHAP** per-borrower explainability, and 24/7 health monitoring.
 
 
 
